@@ -1,0 +1,38 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; }
+body { font-family: "Poppins", "Segoe UI", Arial, sans-serif; color: white; overflow: hidden; }
+.hero {
+  min-height: 100vh; min-height: 100svh; position: relative; overflow: hidden;
+  background-image: url("images/biking.jpg"); background-position: center; background-size: cover;
+  transition: background-image .35s ease;
+}
+.shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,24,18,.45), rgba(10,24,18,.12) 55%, rgba(10,24,18,.04)), linear-gradient(0deg, rgba(0,0,0,.24), transparent 50%); }
+.nav { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 5px; z-index: 2; }
+.nav a { color: white; text-decoration: none; font-size: 12px; padding: 9px 14px; border-radius: 3px; transition: .2s; }
+.nav a:hover, .nav a.active { background: #39d77b; }
+.hero-content { position: absolute; top: 21%; left: clamp(28px, 9vw, 150px); width: min(470px, 80vw); z-index: 2; }
+.eyebrow { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; opacity: .85; margin-bottom: 8px; }
+h1 { font-size: clamp(36px, 4vw, 58px); font-weight: 750; line-height: 1.05; letter-spacing: -.8px; }
+h2 { color: #37d77a; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.1; margin-top: 12px; font-weight: 750; }
+.description { font-size: 13px; line-height: 1.6; max-width: 360px; margin: 13px 0 20px; text-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.see-more { border: 0; background: #fff; color: #222; padding: 12px 24px; font-size: 12px; font-weight: 600; letter-spacing: 1px; cursor: pointer; transition: .2s; }
+.see-more:hover { background: #39d77b; color: white; transform: translateY(-2px); }
+.gallery-controls { position: absolute; bottom: 28px; right: clamp(22px, 8vw, 140px); display: flex; align-items: center; gap: 18px; z-index: 3; }
+.arrows { display: flex; gap: 7px; }
+.arrows button { width: 34px; height: 34px; border: 0; border-radius: 50%; background: #39d77b; color: white; font-size: 23px; cursor: pointer; display: grid; place-items: center; transition: .2s; }
+.arrows button:hover { background: white; color: #2ab66a; transform: scale(1.08); }
+.thumbnails { display: flex; gap: 12px; }
+.thumbnail { border: 2px solid transparent; padding: 0; width: clamp(75px, 8vw, 120px); height: clamp(105px, 13vw, 170px); border-radius: 14px; overflow: hidden; cursor: pointer; background: transparent; box-shadow: 0 5px 18px rgba(0,0,0,.2); transition: .25s; }
+.thumbnail img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumbnail:hover { transform: translateY(-6px); }
+.thumbnail.selected { border-color: #39d77b; transform: translateY(-5px); }
+@media (max-width: 700px) {
+  .nav { top: 12px; gap: 0; width: max-content; max-width: 95vw; }
+  .nav a { font-size: 11px; padding: 8px 9px; }
+  .hero-content { top: 18%; left: 7vw; width: 85vw; }
+  .description { max-width: 300px; }
+  .gallery-controls { right: 5vw; bottom: 20px; gap: 10px; flex-direction: column-reverse; align-items: flex-end; }
+  .thumbnails { gap: 8px; }
+  .thumbnail { width: 19vw; max-width: 95px; height: 25vw; max-height: 125px; border-radius: 10px; }
+}
+@media (max-width: 420px) { .nav a { padding: 7px 6px; } .eyebrow { display: none; } h1 { font-size: 35px; } h2 { font-size: 34px; } }

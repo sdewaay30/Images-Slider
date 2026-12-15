@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Park Activities</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="hero" id="hero">
+    <div class="shade"></div>
+    <nav class="nav">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero-content" id="home">
+      <p class="eyebrow">A little time outdoors</p>
+      <h1>Park Activities</h1>
+      <h2 id="activity-title">Biking</h2>
+      <p class="description" id="description">Explore winding park paths, enjoy the sunshine, and discover the fun of a day outdoors.</p>
+      <button class="see-more" id="see-more">See More</button>
+    </section>
+
+    <div class="gallery-controls">
+      <div class="arrows">
+        <button id="previous" aria-label="Previous image">&#8249;</button>
+        <button id="next" aria-label="Next image">&#8250;</button>
+      </div>
+      <div class="thumbnails" id="thumbnails" aria-label="Choose an activity image">
+        <button class="thumbnail" data-index="0" aria-label="Bubbles"><img src="images/bubbles.jpg" alt="Child playing with bubbles in the park"></button>
+        <button class="thumbnail" data-index="1" aria-label="Reading"><img src="images/reading.jpg" alt="Child reading on a park bench"></button>
+        <button class="thumbnail" data-index="2" aria-label="Reading together"><img src="images/reading-together.jpg" alt="Two children reading together"></button>
+        <button class="thumbnail selected" data-index="3" aria-label="Biking"><img src="images/biking.jpg" alt="Child biking along a park path"></button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
